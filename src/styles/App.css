@@ -1,0 +1,224 @@
+/* src/styles/App.css */
+.app-container {
+  padding: 20px;
+}
+
+.nav {
+  margin-bottom: 20px;
+  border-bottom: 1px solid #ccc;
+  padding-bottom: 10px;
+}
+
+.nav-link {
+  margin-right: 15px;
+  text-decoration: none;
+  color: #007AFF;
+}
+
+/* Home Screen Styles */
+.average-prices {
+  margin-bottom: 30px;
+  padding: 15px;
+  background-color: #f5f5f5;
+  border-radius: 8px;
+}
+
+.price-item {
+  margin: 10px 0;
+}
+
+.menu-grid {
+  display: grid;
+  gap: 15px;
+}
+
+.menu-card {
+  border: 1px solid #ddd;
+  padding: 15px;
+  border-radius: 8px;
+  background-color: white;
+}
+
+.menu-card h3 {
+  margin: 0 0 10px 0;
+}
+
+.menu-card p {
+  margin: 5px 0;
+}
+
+/* Manage Menu Styles */
+.manage-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-input {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+}
+
+.form-select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+}
+
+.submit-button {
+  padding: 10px 20px;
+  background-color: #007AFF;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.remove-button {
+  padding: 5px 10px;
+  background-color: #FF3B30;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.menu-item-card {
+  border: 1px solid #ddd;
+  padding: 15px;
+  border-radius: 8px;
+  background-color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.menu-item-info h4 {
+  margin: 0 0 5px 0;
+}
+
+.menu-item-info p {
+  margin: 2px 0;
+}
+
+/* Guest View Styles */
+.filter-container {
+  margin-bottom: 20px;
+}
+
+.filter-select {
+  padding: 8px;
+  border-radius: 5px;
+}
+
+.guest-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 15px;
+}
+
+.guest-card {
+  border: 1px solid #ddd;
+  padding: 15px;
+  border-radius: 8px;
+  background-color: white;
+}
+
+.guest-card h3 {
+  margin: 0 0 10px 0;
+  color: #333;
+}
+
+.guest-card p {
+  margin: 5px 0;
+  color: #666;
+}
+
+.price-display {
+  margin: 5px 0;
+  font-size: 18px;
+  font-weight: bold;
+  color: #007AFF;
+}
+/* Menu Editor Screen Styles */
+.menu-editor-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+.menu-items-grid {
+  display: grid;
+  gap: 10px;
+}
+
+.editor-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.editor-form-field {
+  display: flex;
+  flex-direction: column;
+}
+
+.editor-form-input {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+}
+
+.editor-form-select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+}
+
+.editor-submit-button {
+  padding: 10px 20px;
+  background-color: #007AFF;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.editor-remove-button {
+  padding: 5px 10px;
+  background-color: #FF3B30;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.editor-menu-item-card {
+  border: 1px solid #ddd;
+  padding: 15px;
+  border-radius: 8px;
+  background-color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.editor-menu-item-info h4 {
+  margin: 0 0 5px 0;
+}
+
+.editor-menu-item-info p {
+  margin: 2px 0;
+}
