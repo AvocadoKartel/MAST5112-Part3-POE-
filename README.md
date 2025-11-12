@@ -1,14 +1,14 @@
 This is a restaurant management app that helps chefs manage their menu and allows guests to view the menu. The app has three main screens that work together.
 
 How the App Works
-🏠 Home Screen
+Home Screen
 Shows the complete menu with all food items
 
 Displays average prices for each course type (Starter, Main, Dessert)
 
 No editing features - just for viewing the full menu
 
-👨‍🍳 Manage Menu Screen (For Chefs)
+Manage Menu Screen (For Chefs)
 Add new menu items using a simple form
 
 Remove items from the menu with delete buttons
@@ -19,11 +19,11 @@ Form includes:
 
 Food name
 
-Price (in dollars)
+Price 
 
 Course type (Starter, Main, or Dessert)
 
-👥 Guest View Screen (For Customers)
+Guest View Screen (For Customers)
 View the menu in a nice layout
 
 Filter by course type - see only Starters, Mains, or Desserts
@@ -105,18 +105,18 @@ Browse the menu items
 See prices and course information
 
 Features Summary
-✅ Add new menu items
+Add new menu items
 
-✅ Delete menu items
+Delete menu items
 
-✅ View complete menu
+View complete menu
 
-✅ See average prices by course
+See average prices by course
 
-✅ Filter menu by course type
+Filter menu by course type
 
-✅ Clean, professional design
+Clean, professional design
 
-✅ Easy navigation
+Easy navigation
 
-✅ Responsive layout
+Responsive layout
